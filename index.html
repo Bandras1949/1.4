@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bestiák – 1.4 Alvilág</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f5f0e8;
+  --ink: #2e1f10;
+  --ink3: #8a6848;
+  --gold: #7a5030;
+  --border: #d6c9b0;
+}
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+body {
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Cormorant Garamond", Georgia, serif;
+  max-width:700px;
+  margin:0 auto;
+  padding:48px 28px 72px;
+}
+.eyebrow {
+  font-family:"Cinzel", serif;
+  font-size:10px;
+  letter-spacing:.25em;
+  color:var(--ink3);
+  text-transform:uppercase;
+  margin-bottom:10px;
+}
+.scene-title {
+  font-family:"Cinzel", serif;
+  font-size:30px;
+  font-weight:600;
+  color:var(--ink);
+  border-bottom:1px solid var(--border);
+  padding-bottom:16px;
+  margin-bottom:28px;
+  letter-spacing:.04em;
+}
+.scene-text {
+  font-size:18px;
+  line-height:1.6;
+  color:var(--ink);
+  letter-spacing:.01em;
+}
+.scene-text p {
+  margin-bottom:1em;
+  text-align:justify;
+  hyphens:auto;
+}
+.scene-text p.first::first-letter {
+  font-size:clamp(2.5em, 8vw, 3.4em);
+  float:left;
+  line-height:.82;
+  margin:.05em .12em 0 0;
+  color:var(--gold);
+  font-family:"Cinzel", serif;
+  font-weight:600;
+}
+.scene-image img {
+  width:100%;
+  border-radius:8px;
+  margin:32px 0 8px;
+  box-shadow:0 4px 24px rgba(0,0,0,.22);
+  display:block;
+}
+.scene-image figcaption {
+  font-size:14px;
+  color:var(--ink3);
+  text-align:center;
+  margin-bottom:24px;
+}
+.dialogue {
+  margin-left:1.25rem;
+  padding-left:1rem;
+  border-left:2px solid var(--border);
+  font-style:italic;
+}
+.divider {
+  width:48px;
+  height:1px;
+  background:linear-gradient(to right,transparent,var(--gold),transparent);
+  margin:40px auto 0;
+}
+@media (max-width: 480px) {
+  body { padding:32px 18px 56px; }
+  .scene-title { font-size:24px; }
+  .scene-text { font-size:17px; }
+}
+</style>
+</head>
+<body>
+  <div class="eyebrow">Bestiák · I. Fejezet</div>
+  <div class="scene-title">1.4 Alvilág</div>
+  <div class="scene-text">
+    <p class="first">A város alatt is van város. Nem a térképeken, nem a hivatalos nyilvántartásokban. Csatornajáratok, elhagyott pincék, a rendszer emésztőrendszere.</p>
+    <p>Az éjszaka itt értelmét veszti – mindig sötét van, kivéve, ha lopják az áramot. És lopják. A levegő nehéz. Nem egyszerűen büdös, hanem sűrű: a rozsdás vas, az állott víz és a város emésztésének tömény szaga. Aki itt vesz levegőt, az harapni is tudja.</p>
+    <p>A csarnok, amit elfoglaltak, valamikor egy hőközpont lehetett. Most a Senkik birodalma. Rozsdás csövek futnak a mennyezet alatt, némelyik még most is forrón lüktet, mintha a város erei lennének. A padlón olvadt viasz és fekete korom – itt mindent elégettek, ami éghető, és néha azt is, ami nem.</p>
+
+    <figure class="scene-image">
+      <img src="./kepek/alvilag-1.png" alt="Patkány-vezér, Hiéna és Varjú egy rozsdás hőközpont csarnokában.">
+    </figure>
+
+    <p>Patkány-vezér a legnagyobb tartály tetején ült. Nem trónus ez, csak a legmagasabb pont, ahonnan látni lehetett, ki lop a zsákmányból. Feje keskeny, szeme vörösen izzott a félhomályban. Füle állandó mozgásban, egyszerre hallgatta a csarnok neszeit és a felszínről leszivárgó hazugságokat. Ruházata különös elegye az elegánsnak és az ocsmánynak: finom bőrkabát egy miniszteri ruhatárból, hozzá mocskos nadrág egy hajléktalantól. A stílust a szükség diktálta.</p>
+    <p>Mellette Varjú állt. Fekete feje éles kontrasztban a nyak szürkés tollaival. Szeme hideg fény, mint a penge éle. Jegyzetfüzetében számok. Nem használt számológépet, a fejében volt az egész főkönyv. Öltözéke tiszta, majdnem elegáns – de nem az övé. Lopott, mint minden ebben a világban.</p>
+    <p>Denevér a plafon repedésébe csimpaszkodik. Ő az előrejelző rendszer, a hangradar. A visszhangok olvasója. Nem lát, de hallja a rendszer titkos hangjait is. Érzi a vibrációt a falakban.</p>
+    <p>A tartály előtt, a földön kuporgott Hiéna. Színei koszosak, de foltos bundája alatt izmai egészségtől duzzadtak. Arcán állandó vigyorszerű kifejezés, még akkor is, amikor épp nem nevetett. Ritkán nem nevetett. Hangja rekedtes, mint aki üveget rágott. Mellette a friss zsákmány – műszaki cikkek, gyógyszerek, konzervek. A felszín kincsei itt, a mélyben.</p>
+    <p>A csarnok hátsó falánál egy tucat további árnyék. A hierarchia legalja a hierarchia legalján. Senkik. Vakond a sarokban földet túr, Borz a raktárt őrzi, testével elzárva a bejáratot. Sündisznó szúrós fegyvereivel a folyosó sarkában gubbaszt.</p>
+
+    <figure class="scene-image">
+      <img src="./kepek/alvilag-2.png" alt="Hiéna két zsákmánnyal teli táskával.">
+    </figure>
+
+    <p>Nyest, a Mezőgazdasági Minisztériumba beépült bestia, a táskájában kotorászik. Egy pendrive-ot keres, amelyre földhasználati térképeket, támogatási listákat, e-maileket és szerződéstervezeteket másolt. Az információt jó pénzért árulja a pályázóknak és a tartalomgyártóknak — mindig akad, aki fizet érte.</p>
+
+    <figure class="scene-image">
+      <img src="./kepek/alvilag-3.png" alt="Varjú újságírói jegyzetfüzettel és telefonjával.">
+    </figure>
+
+    <p>Patkány lecsúszott a tartályról. Mozgása folyékony, mint a higany. Odalépett a kályhához, ami a sarokban füstölt. Melegedni akart. A csatornában a hideg nem a hőmérőn látszik, hanem a csontokban.</p>
+    <p>A füstben alakok mozogtak. Diszkréció. Itt nem kérdeztek neveket, csak árakat.</p>
+    <p class="dialogue">– Játék? – Patkány hangja hirtelen hasított a félhomályba. Magasabb fekvésben, de nem kellemetlen. – Milyen játék?</p>
+    <p>Varjú előrelépett, hangja a sötétből szűrődött elő. Fekete szárnyszerű karjai elrendezték a nemrég szerzett papírokat.</p>
+    <p class="dialogue">– Nagy Játék. Fent így nevezik. – Szeme végigfutott a lapokon. – Pontrendszer. Akinek több pontja van, az többet ér. Aki többet ér, több pontot kap. Aki több pontot gyűjt, több szavazattal rendelkezik.</p>
+    <p class="dialogue">– És mi mennyi pontot kapunk? – kérdezte Patkány.</p>
+    <p class="dialogue">– Semennyit – sziszegte Hiéna, és felröhögött. A hangja olyan volt, mintha rozsdás zsanért feszegetnének. – Mi a statisztikai hibahatár vagyunk. A kerekítési hiba. Mi nem létezünk. Hivatalosan.</p>
+    <p>Patkány lassan bólintott. Vörös szeme hunyorgott a füstben, mégis élesen látott.</p>
+    <p class="dialogue">– Nekünk játék az élet – mondta suttogva. – Segíti a túlélést.</p>
+    <p>Varjú közelebb lépett. Idegesen pislogott. Ujjai doboltak a combján.</p>
+    <p class="dialogue">– Mr. Harminc Százalék – suttogta. Nem tiszteletből halkította le a hangját, hanem félelemből. Ez a név drágább volt, mint az arany. – Ő áll az egész mögött. Le fogja csapolni a hasznot. Mindenről lecsapolja.</p>
+
+    <figure class="scene-image">
+      <img src="./kepek/alvilag-4.png" alt="Nyest futva, táskával és szóródó dokumentumokkal.">
+    </figure>
+
+    <p>A tartály rezgett, ahogy a felszínen egy teherautó áthaladt felettük. A rezgés végigfutott a csöveken, mintha a város gyomra korogna.</p>
+    <p>Hiéna teste megfeszült, ugrásra készült. De meggondolta magát, nem ugrott – csak nevetett.</p>
+    <p class="dialogue">– Jó nekünk így is – mondta végül. – Amíg ők fényes nappal „törvényesen” lopnak, mi lopunk az árnyékban, saját kockázatra. Legalább mi tudjuk, hogy bűnözők vagyunk.</p>
+    <p>Patkány arca hullámzott a tűz fényében.</p>
+    <p class="dialogue">– És mennyit fizessünk Mr. Harminc Százalék-nak? – kérdezte Hiéna, bár tudta előre.</p>
+    <p class="dialogue">– Hülye kérdés. Annyit, amennyit mindig – válaszolta Varjú tényszerűen.</p>
+    <p>Hiéna szeme összeszűkült, fogai villantak. – Nem lenne elég húsz?</p>
+    <p>Patkány lassan megrázta a fejét. – Fizessük ki a harmincat. Alkotmányos költség. Ez a belépőjegy. Ha nem fizetsz a pénztárnál, kidobnak a moziból. És mi szeretnénk végignézni a filmet.</p>
+    <p>Varjú karja a zakója alá nyúlt. Ujjai között bankjegyek jelentek meg – piszkosak, gyűröttek, de valódiak. Itt lent nincs utalás, nincs applikáció. Csak a papír, aminek szaga van.</p>
+    <p class="dialogue">– A holnapi szállítmány – mondta, miközben számolt. – Tíz csomag fehér, további tíz adagra van még rendelésünk. Patrióta kaszt. Fizetnek rendesen. A stresszhez kell nekik a lazítás.</p>
+    <p class="dialogue">– Akkor tíz – bólintott Patkány. – Se több, se kevesebb.</p>
+    <p>A levegő hirtelen megváltozott. A bűzbe valami idegen szag vegyült: kölni és fertőtlenítőszer. A Hivatal szaga. Steril és veszélyes.</p>
+    <p>Hiéna orrlyukai kitágultak.</p>
+    <p class="dialogue">– Valaki jön – mormolta.</p>
+    <p class="dialogue">– Darázs – válaszolta Patkány, és a szőre felborzolódott. – A kém.</p>
+    <p class="dialogue">– Az informátor – javította ki Hiéna.</p>
+    <p class="dialogue">– A behajtó – pontosított Varjú.</p>
+    <p class="dialogue">– Tegyük el, ami nem az övé – morogta Hiéna, a műszaki cikkekre pillantva.</p>
+    <p>Patkány teste megmerevedett. Az üzenet egyértelmű volt – minden marad, ahol van. Darázzsal nem érdemes ujjat húzni.</p>
+
+    <figure class="scene-image">
+      <img src="./kepek/alvilag-5.png" alt="Darázs, felfegyverzett behajtóként.">
+    </figure>
+
+    <p>Nem látták az érkezőt, csak a hatását. A csarnok mélyén az árnyékok átrendeződtek, a beszélgetés elhalt, a csövek duruzsolása is elcsendesedett.</p>
+    <p>Patkány felállt. Teste kiegyenesedett, arca elsimult. <em>Most színészkedem.</em></p>
+    <p class="dialogue">– Megállapodtunk – mondta halkan, de úgy, hogy az egész csarnok hallja. – Folytatjuk, mint eddig. Fizetünk, mint eddig.</p>
+    <p>Varjú és Hiéna bólintottak. Nem egyszerre, de ugyanazzal a megadással.</p>
+    <p>A kályhában ropogtak a fa hasábok. Borz szerezte. Valahol a távolban megszólalt egy harang. Tizennégyet ütött. Nem tudni, ez mit jelent. Itt lent az idő relatív.</p>
+    <p>Patkány füle hegyeződött. Minden hang információ. És az információ hatalom.</p>
+    <p class="dialogue">– A Nagy Játék – mormogta maga elé, gúnyosan. – Fent játszanak. Mi meg takarítunk utánuk.</p>
+    <p class="dialogue">– Mintha az élet nem lenne már amúgy is játék – mondta Hiéna, és nevetett. De most másképp. Keserűbben. – Mi ismerjük a szabályokat.</p>
+    <p class="dialogue">– Ismerjük – bólintott Patkány. – Mi látjuk mindkét oldalt. Fent és lent. Fent a törvényeket gyártják, ide lentre meg a szar érkezik. És hidd el, a kettő között nincs nagy különbség.</p>
+    <p class="dialogue">– Ez előny – tette hozzá Varjú, szárnyával igazítva egyet lopott zakóján. – Előny volt és az is marad.</p>
+    <p>A csarnok légkörében van valami. Nem félelem, inkább a tisztánlátás nyugalma. A tudás. Annak a tiszta megértése, hogy a világ miként működik valójában – nem az ideálok, hanem a lefolyócsövek szintjén.</p>
+    <p>Patkány újra a tűzbe meredt.</p>
+    <p class="dialogue">– Mindent látunk, mindent hallunk a mélyből – mondta halkan. – És nem felejtünk.</p>
+    <p>A hátsó falnál Vakond megállt a túrásban. Borz feje megbillent. Sündisznó szúrós teste megfeszült. Ízlelgették a gondolatot. Mintha a sötétség is egyetértene.</p>
+    <p>Fent, ahol a hatalmasok álmodtak, már csend volt.</p>
+    <p>Aztán – a csövekben – valami megrezgett. Nem teherautó. Nem a föld. Valami más. Messziről jövő, mély, rezgő hang.</p>
+    <p>Patkány füle fölegyenesedett. Hosszan hallgatott. Vörös szeme összeszűkült.</p>
+    <p class="dialogue">– Fent valami készül – mondta halkan. Varjú és Hiéna ránéztek.</p>
+    <p class="dialogue">– Mozgás – folytatta Patkány. – Kolostor. Parancsok. És ha fent lehúzzák a vécét, az előbb-utóbb ideér.</p>
+    <p class="dialogue">Készüljetek.</p>
+    <div class="divider"></div>
+  </div>
+</body>
+</html>
